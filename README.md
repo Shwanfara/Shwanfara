@@ -1,6 +1,6 @@
 # Shwan Fara
 
-Full-stack developer in Stockport, Greater Manchester. I build web products end to end: interface, backend, payments, email and the tests that keep them working.
+Full-stack developer in Manchester. I build web products end to end: interface, backend, payments, email and the tests that keep them working.
 
 ## QuoteRoutine
 
