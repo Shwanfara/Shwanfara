@@ -18,7 +18,7 @@ I founded QuoteRoutine and built it from an empty repository to a live product. 
 
 Built with TypeScript, React, Cloudflare Workers, D1 and R2, Stripe Checkout and subscriptions, Microsoft Graph, the ServiceM8 API, Playwright and GitHub Actions.
 
-The repository is private. I'm happy to walk through the code on a screen share.
+The code belongs to the company and stays private. The live product and demo are linked above.
 
 ## Other work
 
