@@ -14,7 +14,7 @@ I founded QuoteRoutine and built it from an empty repository to a live product. 
 | Documentation | about 35,000 lines |
 | Automated tests | about 8,700 (Node against the built server, plus Playwright browser tests with accessibility checks) |
 | Commits | about 3,000 since August 2026 |
-| Database | 124 migrations |
+| Database | 202 tables, 118 migrations |
 
 Built with TypeScript, React, Cloudflare Workers, D1 and R2, Stripe Checkout and subscriptions, Microsoft Graph, the ServiceM8 API, Playwright and GitHub Actions.
 
